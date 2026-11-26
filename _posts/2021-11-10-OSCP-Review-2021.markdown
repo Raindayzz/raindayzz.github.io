@@ -1,6 +1,6 @@
 ---
 layout: post
-title:  "OSCP Reivew 2021"
+title:  "OSCP Review 2021"
 date:   2021-11-10 12:44:14 -0400
 categories: review
 ---

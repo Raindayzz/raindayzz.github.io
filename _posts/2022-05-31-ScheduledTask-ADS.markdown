@@ -2,7 +2,8 @@
 layout: post
 title:  "Suspicious System Scheduled Task/Job ADS"
 date:   2022-05-31 12:44:14 -0400
-categories: review
+categories: TechnicalBlog
+redirect_from: /review/2022/05/31/ScheduledTask-ADS.html
 ---
 
 ## Suspicious System Scheduled Task/Job

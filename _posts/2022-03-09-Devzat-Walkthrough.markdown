@@ -3,6 +3,7 @@ layout: post
 title:  "Devzat Walkthrough"
 date:   2022-03-20 12:44:14 -0400
 categories: boxwriteup
+redirect_from: /boxwriteup/2022/03/20/Devzat-Walkthrough-copy.html
 ---
 
 Devzat is rated at a medium box and had pretty cool stuff on it that could lead down some rabbit holes. 

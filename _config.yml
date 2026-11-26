@@ -25,6 +25,14 @@ kramdown:
 plugins:
   - jekyll-feed
   - jekyll-seo-tag
+  - jekyll-redirect-from
+
+# Default link-preview image (Open Graph / Twitter card)
+defaults:
+  - scope:
+      path: ""
+    values:
+      image: /assets/images/social-card.jpg
 
 exclude:
   - README.md
