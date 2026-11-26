@@ -12,18 +12,19 @@ I am forever a student and this site is just to shed some light of my past exper
 
 ## Work
 
-<ul class="timeline">
-  <li><b>AWS</b> - Offensive Prelaunch Security</li>
-  <li><b>Amazon</b> - Offensive Network Security Team</li>
-  <li><b>Optiv</b> - Offensive Security Consultant</li>
-  <li><b>Deloitte</b> - Offensive Security Consultant</li>
+<ul class="xp">
+  <li><span class="xp-logo"><img src="{{ '/assets/images/logos/amazon.svg' | relative_url }}" alt="Amazon logo" loading="lazy"></span><span class="xp-text"><b>Amazon</b><span>Offensive Network Security Team</span></span></li>
+  <li><span class="xp-logo"><img src="{{ '/assets/images/logos/aws.svg' | relative_url }}" alt="AWS logo" loading="lazy"></span><span class="xp-text"><b>AWS</b><span>Offensive Prelaunch Security</span></span></li>
+  <li><span class="xp-logo"><img src="{{ '/assets/images/logos/optiv.svg' | relative_url }}" alt="Optiv logo" loading="lazy"></span><span class="xp-text"><b>Optiv</b><span>Offensive Security Consultant</span></span></li>
+  <li><span class="xp-logo"><img src="{{ '/assets/images/logos/deloitte.svg' | relative_url }}" alt="Deloitte logo" loading="lazy"></span><span class="xp-text"><b>Deloitte</b><span>Offensive Security Consultant</span></span></li>
+  <li><span class="xp-logo xp-logo-sq"><img src="{{ '/assets/images/logos/swift.svg' | relative_url }}" alt="SWIFT logo" loading="lazy"></span><span class="xp-text"><b>SWIFT</b><span>Security Operations Center (SOC)</span></span></li>
 </ul>
 
 ## Education
 
-<ul class="timeline">
-  <li><b>MBA</b>, Auburn University (Expected 2027)</li>
-  <li><b>Bachelor of Science</b> in Software Engineering</li>
+<ul class="xp">
+  <li><span class="xp-logo"><img src="{{ '/assets/images/logos/auburn.png' | relative_url }}" alt="Auburn University logo" loading="lazy"></span><span class="xp-text"><b>Auburn University</b><span>MBA · Expected 2027</span></span></li>
+  <li><span class="xp-logo"><img src="{{ '/assets/images/logos/uvawise.svg' | relative_url }}" alt="UVA Wise logo" loading="lazy"></span><span class="xp-text"><b>The University of Virginia’s College at Wise</b><span>B.S. Software Engineering</span></span></li>
 </ul>
 
 ## Certifications
@@ -49,4 +50,4 @@ I am forever a student and this site is just to shed some light of my past exper
   <span>🎮 Apex Legends</span>
 </div>
 
-<p class="credits mono">Image credits: <i>Calavera Tapatía</i> (c. 1899) by José Guadalupe Posada and Manuel Manilla, public domain, via the <a href="https://www.artic.edu/artworks/52264">Art Institute of Chicago</a> (cropped). Flames photo by Patrick Hendry, <a href="https://commons.wikimedia.org/wiki/File:Patrick-hendry-438303_Flames_in_the_night.jpg">CC BY-SA 4.0</a>. 404 art: Vincent van Gogh, <i>Head of a Skeleton with a Burning Cigarette</i> (1886), public domain. Certification badges are trademarks of their respective issuers.</p>
+<p class="credits mono">Image credits: <i>Calavera Tapatía</i> (c. 1899) by José Guadalupe Posada and Manuel Manilla, public domain, via the <a href="https://www.artic.edu/artworks/52264">Art Institute of Chicago</a> (cropped). Flames photo by Patrick Hendry, <a href="https://commons.wikimedia.org/wiki/File:Patrick-hendry-438303_Flames_in_the_night.jpg">CC BY-SA 4.0</a>. 404 art: Vincent van Gogh, <i>Head of a Skeleton with a Burning Cigarette</i> (1886), public domain. Company, university and certification logos are trademarks of their respective owners.</p>

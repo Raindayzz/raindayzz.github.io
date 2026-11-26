@@ -333,6 +333,25 @@ img { max-width: 100%; height: auto; }
 .prose .cert .badge-img { flex: none; width: 64px; height: 64px; object-fit: contain; margin: 0; border: 0; border-radius: 0; cursor: default; }
 .cert b { display: block; font-family: var(--display); font-weight: 800; font-size: 17px; letter-spacing: -.01em; color: var(--text); margin-bottom: 2px; }
 .cert small { display: block; margin-top: 4px; font-size: 11px; color: var(--muted); text-transform: uppercase; letter-spacing: .06em; }
+.xp { list-style: none; padding: 0 !important; margin: 0 0 2.2em; position: relative; }
+.xp::before { /* the ember line the logos sit on */
+  content: ""; position: absolute; left: 37px; top: 20px; bottom: 20px; width: 2px;
+  background: linear-gradient(to bottom, var(--fire), color-mix(in srgb, var(--fire) 15%, transparent));
+}
+.xp li { position: relative; display: flex; align-items: center; gap: 18px; margin: 0; padding: 9px 0; }
+.xp li::marker { content: none; }
+.xp-logo {
+  position: relative; z-index: 1; flex: none; width: 76px; height: 40px; padding: 7px 11px;
+  background: #fff; border-radius: 999px; display: flex; align-items: center; justify-content: center;
+  box-shadow: 0 0 0 4px var(--bg), 0 0 0 5px var(--border-strong); transition: box-shadow .2s, transform .2s;
+}
+.xp li:hover .xp-logo { box-shadow: 0 0 0 4px var(--bg), 0 0 0 5px var(--fire), 0 0 18px -2px var(--fire); transform: scale(1.04); }
+.prose .xp-logo img { max-width: 100%; max-height: 100%; width: auto; height: auto; margin: 0; border: 0; border-radius: 0; box-shadow: none; cursor: default; }
+.xp-logo-sq { padding: 2px; }
+.xp-text { display: flex; flex-direction: column; line-height: 1.35; }
+.xp-text b { color: var(--text); font-family: var(--display); font-weight: 700; font-size: 17px; letter-spacing: -.01em; }
+.xp-text span { color: var(--muted); font-size: 14.5px; }
+.xp li:hover .xp-text b { color: var(--fire); }
 .timeline { list-style: none; padding: 0 !important; margin: 0 0 2em; }
 .timeline li { position: relative; padding: 0 0 18px 28px; margin: 0; }
 .timeline li::marker { content: none; }
