@@ -7,9 +7,9 @@ categories: blog
 
 # Overview and Disclaimer
 
-This blog will bascially talk about what I do on a "normal" day. **Disclaimer that this can vary from a pentest to use case development to EDR troubleshooting**
+This blog will basically talk about what I do on a "normal" day. **Disclaimer that this can vary from a pentest to use case development to EDR troubleshooting**
 
-Since I work for a large company as a consultant I can get pull on to any project or engagment to provide a cyber service. This blog will basically talk about a normal day on my primary client that is a long term engagmnet
+Since I work for a large company as a consultant I can get pull on to any project or engagement to provide a cyber service. This blog will basically talk about a normal day on my primary client that is a long term engagement
 
 ### Morning 08:30AM - 12:00
 
@@ -17,21 +17,21 @@ Not much of an early riser. I normally get up and rag myself to my desk to fire 
 
 Day starts at 09:00 with a stand up meeting. Basically I'm engulfed with the client team of cyber engineers and we work in "sprints" (Agile, right? lmao) where we cover open tasks for the week and what we are working on. I don't partake too much besides the update I give on what I am working on.
 
-That lasts till about 09:30 and I hop off of the call. Most of my meetings normally start with troubleshooting issues that are still open of came overnight from the SOC. They are also fufilled with content SIEM, threat intelligence, SOC, Client progress, Consultant sync, etc. These can really eat up some of my time and normally a messy part of the day. Not much I can really write about or give examples to not disclose, just know they can be boring or really productive. 
+That lasts till about 09:30 and I hop off of the call. Most of my meetings normally start with troubleshooting issues that are still open of came overnight from the SOC. They are also fulfilled with content SIEM, threat intelligence, SOC, Client progress, Consultant sync, etc. These can really eat up some of my time and normally a messy part of the day. Not much I can really write about or give examples to not disclose, just know they can be boring or really productive. 
 
 ### Lunch 12:00 - 12:15 
 
-This is normally just a sandwhich + smoothie and watch some youtube. Quick lunch, not waisting much time here.
+This is normally just a sandwich + smoothie and watch some youtube. Quick lunch, not waisting much time here.
 
 ### Afternoon 12:20 - 17:00
 
 This is where the meat & potatoes happens. I tend to be free in the early afternoon to really get after some work. Let's give an example of what I did the other day. 
 
-So my job is to hunt down new threats or TTPs in the client enviroment and provide insight on APTs and provide more detection coverage. Easy right? (Crank a Diet Mtn Dew)
+So my job is to hunt down new threats or TTPs in the client environment and provide insight on APTs and provide more detection coverage. Easy right? (Crank a Diet Mtn Dew)
 
-While checking some articles on twitter and securtity blogs, I found something that peaked my interest. A new IOC (Indicator of compromise) to look for in a threat hunting manner. 
+While checking some articles on twitter and security blogs, I found something that peaked my interest. A new IOC (Indicator of compromise) to look for in a threat hunting manner. 
 
-The thing I wanted to look into is file creations / process creations from the Recycle bin on our windows workstations. First thing to do was catch up on the IOCs found in this sweet article. (https://www.cybereason.com/blog/deadringer-exposing-chinese-threat-actors-targeting-major-telcos). Cyberreason has really good articles with examples of new TTPs being used in the wild. Easy enough to find right? Let's start with sysmon
+The thing I wanted to look into is file creations / process creations from the Recycle bin on our windows workstations. First thing to do was catch up on the IOCs found in this sweet article. (https://www.cybereason.com/blog/deadringer-exposing-chinese-threat-actors-targeting-major-telcos). Cybereason has really good articles with examples of new TTPs being used in the wild. Easy enough to find right? Let's start with sysmon
 
 
 Hunt for: cmd/powershell/scripts/LOLBins execution with MS Exchange/IIS parent processes (4688, Sysmon EID 1).

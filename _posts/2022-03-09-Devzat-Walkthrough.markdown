@@ -97,7 +97,7 @@ evilman:
 
 I spent some time fiddling with this but let's leave it alone for now as it will be a huge part of the box later on.
 
-Futher enumerating the web server, we can find it has a subdomain by brute forcing some from a common wordlist.. Guessing game 
+Further enumerating the web server, we can find it has a subdomain by brute forcing some from a common wordlist.. Guessing game 
 
 ```
 ╭─    ~/Hackthebox/Devzat  on   master ?10 ···································································································· ✔  at 18:07:58  ─╮
@@ -830,7 +830,7 @@ patrick:
 
 ```
 
-Taking the hint that the machine is running influxdb. We portforwared this alternative port 8443 and it seems to me a new version of the chat running with an explicit version of the influx DB
+Taking the hint that the machine is running influxdb. We port forwarded this alternative port 8443 and it seems to me a new version of the chat running with an explicit version of the influx DB
 ```
 ╰─ ssh -i id_rsa -L 8443:localhost:8443 patrick@devzat.htb                                                                   ─╯
 ```
@@ -852,7 +852,7 @@ admin:
 
 
 
-Using this github, we are able to exploit the running DB with no changes to the script (other than port forwarding the 8086 port to locahost)
+Using this github, we are able to exploit the running DB with no changes to the script (other than port forwarding the 8086 port to localhost)
 
 ```
     ~/Hackthebox/Devzat  on   master ?12 ···································· INT ✘  took 3m 3s   at 18:57:05  ─╮
@@ -1182,7 +1182,7 @@ We get another credential for perhaps root! We also see there is a new command c
 - File to be pasted into chat
 - Password
 
-We can assume we have the pasword so now let's see if we can dump some files.
+We can assume we have the password so now let's see if we can dump some files.
 
 Dumping Shadow file for password hashes:
 ```

@@ -17,7 +17,7 @@ The follow screenshot demonstrates the service. You may note, it is disabled by 
 
 First thing I noticed is the service is disabled.. This cannot be started/stopped without being enabled first so we launch services (```Win+R and type services.msc```)
 
-Identify the snmptrap service and open the properites.
+Identify the snmptrap service and open the properties.
 
 ![pastedimage1.png](/assets/images/ServicePerm/servicesmsc.png)
 
@@ -41,7 +41,7 @@ Import the module - ```Import-Module PowerUp.ps1```
 
 ![pastedimage5.png](/assets/images/ServicePerm/invoke.png)
 
-The exploit worked, running a few net user commands on the local machine (not domain) shows that the john user was added succesfully.
+The exploit worked, running a few net user commands on the local machine (not domain) shows that the john user was added successfully.
 
 ![pastedimage6.png](/assets/images/ServicePerm/proof.png)
 

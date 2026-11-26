@@ -456,7 +456,7 @@ Okay now if we visit our localhost on port 7000 we will be served the page that 
 
 
 
-After some deafult creds were tried, let's see if we can brute force it with hydra.. I fired up Burp Suite Proxy and tweaked the POST request.
+After some default creds were tried, let's see if we can brute force it with hydra.. I fired up Burp Suite Proxy and tweaked the POST request.
 
 ```bash
 ┌──(raindayzz㉿redfish)-[~/TryHackMe/Internal2]
@@ -479,7 +479,7 @@ I was able to crack the admin password with hydra, rookie stuff.
 
 Now that I am in. I'm going to try to grab a reverse shell with the /script and a common reverse shell injection command from HackTrickxyz
 
-Here is a code snippit to use from hacktricks ( https://book.hacktricks.xyz/pentesting/pentesting-web/jenkins) 
+Here is a code snippet to use from hacktricks ( https://book.hacktricks.xyz/pentesting/pentesting-web/jenkins) 
 
 ```jenkins
 def sout = new StringBuffer(), serr = new StringBuffer()

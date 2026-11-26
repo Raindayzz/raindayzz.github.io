@@ -236,7 +236,7 @@ Base32 has the SUID bit set, we can take advantage of this to read any file we c
 
 ### Obtaining Root
 
-We can run base32 with sudoish permissions. Let's read the shadow file (Linux password file that contians the hashes)
+We can run base32 with sudoish permissions. Let's read the shadow file (Linux password file that contains the hashes)
 
 ```bash
 geisha@geisha:~$ base32 /etc/shadow

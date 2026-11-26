@@ -9,7 +9,7 @@ Long time, no blogs. I've been crazy busy with a new consulting gig and Q4. Glad
 
 By the name of this blog post, you can probably guess what I'm going to rant about this time. That's right, those damn security recovery questions you can't ever remember.
 
-In a few recent penetration tests i've been on, I've seen an increase in self service portals (ManageEngine in particular) and for me, i'm always drooling over these. In particular, the account perspective, there is always a way to identify valid user enumeration. I want to share some light on how easy some of these are and make some recommendations to help secure these more as I seem them poorly implemented.
+In a few recent penetration tests I've been on, I've seen an increase in self service portals (ManageEngine in particular) and for me, I'm always drooling over these. In particular, the account perspective, there is always a way to identify valid user enumeration. I want to share some light on how easy some of these are and make some recommendations to help secure these more as I seem them poorly implemented.
 
 #### Proof Of Concept
 
