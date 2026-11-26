@@ -1,0 +1,38 @@
+# Official badge images live in assets/images/certs/ (sourced from the
+# issuers' Credly / Accredible badge records).
+- code: GXPN
+  name: Exploit Researcher and Advanced Penetration Tester
+  issuer: GIAC
+  file: gxpn.png
+- code: OSAI
+  name: OffSec AI Red Teamer
+  issuer: OffSec
+  file: osai.png
+- code: OSWE
+  name: Offensive Security Web Expert
+  issuer: OffSec
+  file: oswe.png
+- code: OSCP
+  name: Offensive Security Certified Professional
+  issuer: OffSec
+  file: oscp.png
+- code: OSWP
+  name: Offensive Security Wireless Professional
+  issuer: OffSec
+  file: oswp.png
+- code: CRTO
+  name: Certified Red Team Operator
+  issuer: Zero-Point Security
+  file: crto.png
+- code: GCIA
+  name: GIAC Certified Intrusion Analyst / SANS 503
+  issuer: GIAC
+  file: gcia.png
+- code: eJPT
+  name: eLearn Security Junior Penetration Tester
+  issuer: INE
+  file: ejpt.png
+- code: Splunk
+  name: Core Certified User and Power User
+  issuer: Splunk
+  file: splunk.png

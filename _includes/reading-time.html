@@ -1,0 +1,2 @@
+{%- assign words = include.content | strip_html | number_of_words -%}
+{%- assign mins = words | divided_by: 220 | plus: 1 -%}{{ mins }} min read

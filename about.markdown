@@ -4,37 +4,49 @@ title: whoami
 permalink: /about/
 ---
 
-My name is Raindayzz and I am an offensive security consultant based in the VA/DC area. I work professionally in the penetration testing field and have had SOC/blue team experience. My interests include network security, application security, pen-testing, sysadmin, threat detection/intelligence, and keeping up to date with the new exploits.
+<p class="about-intro">My name is Raindayzz and I am an offensive security consultant based in the VA/DC area. I work professionally in the penetration testing field and have had SOC/blue team experience.</p>
 
+My interests include network security, application security, pen-testing, sysadmin, threat detection/intelligence, and keeping up to date with the new exploits.
 
-I am forever a student and this site is just to shed some light of my past experiences or struggles I have had. 
+I am forever a student and this site is just to shed some light of my past experiences or struggles I have had.
 
-Degree: Bachelor of Science in Software Engineering
-- MBA, Auburn University (Expected 2027)
+## Work
 
-Work: Deloitte, Optiv, AWS
-- AWS - Offensive Prelaunch Security
-- Amazon Offensive Network Security Team
+<ul class="timeline">
+  <li><b>AWS</b> - Offensive Prelaunch Security</li>
+  <li><b>Amazon</b> - Offensive Network Security Team</li>
+  <li><b>Optiv</b> - Offensive Security Consultant</li>
+  <li><b>Deloitte</b> - Offensive Security Consultant</li>
+</ul>
 
-**Side Accomplishments**:
+## Education
+
+<ul class="timeline">
+  <li><b>MBA</b>, Auburn University (Expected 2027)</li>
+  <li><b>Bachelor of Science</b> in Software Engineering</li>
+</ul>
+
+## Certifications
+
+<div class="cert-grid">
+{%- for c in site.data.certs %}
+  <div class="cert">{% include cert-badge.html cert=c %}<div><b>{{ c.code }}</b>{{ c.name }}<small class="mono">{{ c.issuer }}</small></div></div>
+{%- endfor %}
+</div>
+
+## Side Accomplishments
+
 - Former DII Athlete
-- Volunteer as a business coach for "E Squared," a program hosted by the 501(c)(3) nonprofit organization Career Partners, Inc. in Culpeper, Virginia. The semester-long program provides local high school students the opportunity to partner with coaches, create new business ventures and pitch them to hypothetical investors for a chance at receiving $10,000 in scholarship funds. 
+- Volunteer as a business coach for "E Squared," a program hosted by the 501(c)(3) nonprofit organization Career Partners, Inc. in Culpeper, Virginia. The semester-long program provides local high school students the opportunity to partner with coaches, create new business ventures and pitch them to hypothetical investors for a chance at receiving $10,000 in scholarship funds.
 - Former Elementary 4th & 5th Grade President
 
+## Side Interests
 
-**Certifications**:
-- GXPN - Exploit Researcher and Advanced Penetration Tester
-- OSAI - OffSec AI Red Teamer
-- OSWE - Offensive Security Web Expert
-- OSWP - Offensive Security Wireless Professional 
-- OSCP – Offensive Security Certified Professional 
-- CRTO - Certified Red Team Operator
-- GIAC Certified Intrusion Analyst / SANS 503 
-- eLearn Security Junior Penetration Tester 
-- SPLUNK Core Certified User and Power User 
+<div class="pills">
+  <span>🎣 Fishing</span>
+  <span>🏈 Sports (most specifically Washington sports)</span>
+  <span>🍺 Beer of all kinds</span>
+  <span>🎮 Apex Legends</span>
+</div>
 
-**Side Interests**:
-- Fishing
-- Sports (Most specifically Washington Sports)
-- Beer of all kinds
-- Apex Legends
+<p class="credits mono">Image credits: <i>Calavera Tapatía</i> (c. 1899) by José Guadalupe Posada and Manuel Manilla, public domain, via the <a href="https://www.artic.edu/artworks/52264">Art Institute of Chicago</a> (cropped). Flames photo by Patrick Hendry, <a href="https://commons.wikimedia.org/wiki/File:Patrick-hendry-438303_Flames_in_the_night.jpg">CC BY-SA 4.0</a>. 404 art: Vincent van Gogh, <i>Head of a Skeleton with a Burning Cigarette</i> (1886), public domain. Certification badges are trademarks of their respective issuers.</p>

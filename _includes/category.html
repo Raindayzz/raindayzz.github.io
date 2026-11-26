@@ -1,0 +1,3 @@
+{%- assign cat_key = include.cat | downcase -%}
+{%- assign cat_label = site.category_labels[cat_key] | default: include.cat -%}
+<span class="tag tag-{{ cat_key }}">{{ cat_label }}</span>

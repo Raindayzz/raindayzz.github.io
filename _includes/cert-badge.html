@@ -1,0 +1,2 @@
+{%- assign c = include.cert -%}
+<img class="badge-img" src="{{ '/assets/images/certs/' | append: c.file | relative_url }}" alt="{{ c.code }} - {{ c.name }} badge" width="200" height="200" loading="lazy">

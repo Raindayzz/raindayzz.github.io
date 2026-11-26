@@ -1,0 +1,81 @@
+---
+layout: default
+---
+{%- assign posts = site.posts -%}
+{%- assign featured = posts | first -%}
+<section class="hero">
+  <div class="hero-media" aria-hidden="true">
+    <img class="hero-flames" src="{{ '/assets/images/hero/flames.jpg' | relative_url }}" alt="" width="1920" height="1280">
+  </div>
+  <div class="wrap hero-inner">
+    <figure class="hero-print">
+      <img src="{{ '/assets/images/hero/suit-skull.jpg' | relative_url }}" alt="Engraving of a skeleton in a suit and necktie raising a glass" width="900" height="1269" fetchpriority="high">
+      <figcaption class="mono">Posada &amp; Manilla, <i>Calavera Tapatía</i>, c. 1899</figcaption>
+    </figure>
+    <div class="hero-copy">
+      <p class="kicker mono">Penetration Testing · Vulnerability Research · AI Red Teaming</p>
+      <h1>Offensive security <span class="hot">research.</span></h1>
+      <p class="lede">I'm Raindayzz, an offensive security professional based in the VA/DC area. Here I publish vulnerability research, coordinated CVE disclosures, certification reviews and technical write-ups.</p>
+      <div class="hero-cta">
+        <a class="btn primary" href="#posts">Read the blog</a>
+        <a class="btn" href="{{ '/about/' | relative_url }}">About me</a>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section class="cert-strip">
+  <div class="wrap">
+    <p class="kicker mono">Certifications</p>
+    <ul class="badges">
+      {%- for c in site.data.certs -%}
+      <li title="{{ c.code }} - {{ c.name }}">{% include cert-badge.html cert=c %}</li>
+      {%- endfor -%}
+    </ul>
+  </div>
+</section>
+
+<section class="wrap featured-wrap">
+  <p class="kicker mono">Latest post</p>
+  <a class="featured" href="{{ featured.url | relative_url }}">
+    <div class="meta">
+      {% for c in featured.categories %}{% include category.html cat=c %}{% endfor %}
+      <time>{{ featured.date | date: "%b %-d, %Y" }}</time>
+      <span class="dot">·</span>
+      <span>{% include reading-time.html content=featured.content %}</span>
+    </div>
+    <h2>{{ featured.title }}</h2>
+    {%- assign first_para = featured.content | split: '<p>' | slice: 1, 1 | first | split: '</p>' | first -%}
+    <p>{{ first_para | strip_html | truncatewords: 45 }}</p>
+    <span class="mono read-more">read post →</span>
+  </a>
+</section>
+
+<section class="wrap" id="posts">
+  <div class="list-head">
+    <h2>All posts <span class="muted mono count">{{ posts.size }}</span></h2>
+    <div class="filters" role="group" aria-label="Filter posts">
+      <button class="chip active" data-filter="all">All</button>
+      {%- assign seen = "" -%}
+      {%- for p in posts -%}
+        {%- assign k = p.categories | first | downcase -%}
+        {%- unless seen contains k -%}
+          {%- assign seen = seen | append: k | append: "|" -%}
+          <button class="chip" data-filter="{{ k }}">{{ site.category_labels[k] | default: k }}</button>
+        {%- endunless -%}
+      {%- endfor -%}
+    </div>
+  </div>
+  <ol class="post-list">
+    {%- for p in posts -%}
+    {%- assign k = p.categories | first | downcase -%}
+    <li data-cat="{{ k }}">
+      <a href="{{ p.url | relative_url }}">
+        <time class="mono muted">{{ p.date | date: "%Y-%m-%d" }}</time>
+        <span class="title">{{ p.title }}</span>
+        {% include category.html cat=k %}
+      </a>
+    </li>
+    {%- endfor -%}
+  </ol>
+</section>

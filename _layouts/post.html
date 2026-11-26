@@ -1,0 +1,33 @@
+---
+layout: default
+---
+<div class="progress" aria-hidden="true"><span></span></div>
+<article class="wrap narrow post">
+  <header class="post-head">
+    <a class="back mono" href="{{ '/' | relative_url }}#posts">← cd ..</a>
+    <div class="meta">
+      {% for c in page.categories %}{% include category.html cat=c %}{% endfor %}
+      <time datetime="{{ page.date | date_to_xmlschema }}">{{ page.date | date: "%b %-d, %Y" }}</time>
+      <span class="dot">·</span>
+      <span>{% include reading-time.html content=content %}</span>
+    </div>
+    <h1>{{ page.title }}</h1>
+  </header>
+  <div class="prose">
+    {{ content }}
+  </div>
+  <nav class="post-nav">
+    {% if page.previous %}
+    <a class="card-link prev" href="{{ page.previous.url | relative_url }}">
+      <span class="mono muted">← older</span>
+      <span>{{ page.previous.title }}</span>
+    </a>
+    {% else %}<span></span>{% endif %}
+    {% if page.next %}
+    <a class="card-link next" href="{{ page.next.url | relative_url }}">
+      <span class="mono muted">newer →</span>
+      <span>{{ page.next.title }}</span>
+    </a>
+    {% endif %}
+  </nav>
+</article>
