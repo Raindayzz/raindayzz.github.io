@@ -66,10 +66,3 @@ The ICS/OT security community has a vendor problem that IT security largely solv
 
 ***
 
-# Would I Recommend?
-
-### YES
-
-If you're an IT pentester curious about ICS/OT, this course is a solid bridge. The first few days will feel familiar and the ICS-specific material builds naturally on top of what you already know. The PLC kit, the hands-on labs, and the capstone make it tangible in a way that reading whitepapers never will. Take it in person if you can.
-
-*Disclaimer: I would NOT recommend any SANS course unless an employer is paying for it. 8K+ can be spent on so many Udemy courses, books, or alternative training.*
