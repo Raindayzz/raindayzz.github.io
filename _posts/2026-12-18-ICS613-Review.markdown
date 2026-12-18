@@ -1,0 +1,75 @@
+---
+layout: post
+title:  "SANS ICS613 Review - ICS/OT Penetration Testing & Assessments"
+date:   2026-12-18 12:00:00 -0400
+categories: review
+---
+
+# Overview
+
+[SANS ICS613](https://www.sans.org/cyber-security-courses/ics-ot-penetration-testing-assessments/) is a five-day, hands-on course focused on penetration testing and assessments in ICS/OT environments. The course teaches a top-down active penetration approach aligned to the ICS/OT Cyber Kill Chain. It covers bench and lab testing of industrial devices, firmware and communication analysis, process enumeration for realistic attack scenario development, and culminates in a capstone exercise against a physical ICS range. The course was co-authored by Jason Dely, Tyler Webb, and Don C. Weber.
+
+I've been pentesting IT systems my entire career and had never touched an OT/ICS system before this course. I had some knowledge of PLCs and an insane amount of imposter syndrome whenever I heard about attacks like [Stuxnet](https://en.wikipedia.org/wiki/Stuxnet). I still believe Stuxnet is the best and most interesting well-executed malware that society currently knows about. Who knows what the nation states are sitting on right now. This course doesn't come with a GIAC certification so there is a little less incentive for some people to take it, but I was genuinely excited to get into this space and learn from the people working in it.
+
+I was lucky enough to have my employer, AWS, pay for the training through their [Strive to be the Earth's Best Employer](https://www.amazon.jobs/content/en/our-workplace/leadership-principles) initiative. This is my third SANS course overall but my first two were the GCIA (SANS 503, review [here](https://raindayzz.com/review/2021/07/27/GIAC-SANS503.html)) and the GXPN (SANS 660, review [here](https://raindayzz.com/review/2024/08/03/SANS-660-Review.html)), both taken on-demand from home.
+
+***
+
+# Class Structure
+
+The class had around 15-20 students which made for a really great learning environment. A couple of people from [Dragos](https://www.dragos.com/) were in the class and they seemed like experts, which makes sense since Dragos kind of leads that field from what I've seen. It was a good mix of IT security folks crossing over into OT and people already embedded in the ICS world.
+
+Day one started at a high level and each student received a **CLICK PLC Plus take-home kit** from Automation Direct along with Matrikon OPC server software, and Windows and Kali VMs. Getting to physically hold and interact with a real PLC right off the bat was a great way to ground the course in reality rather than just theory.
+
+After the initial ICS/OT overview, the course pivoted back to IT pentest fundamentals which I appreciated. It reinforced the idea that a lot of what you already know from IT pentesting carries over. The first three days were heavily focused on IT pentesting techniques applied to OT environments, understanding how deployments look from field devices to engineering workstations, proper segmentation, and the protocols that make ICS tick.
+
+We covered Modbus TCP, EtherNet/IP, MQTT, and other ICS-specific protocols and control mechanisms. There was discussion about Poland's CERT report on proper ICS deployment where a PLC had a satellite modem that allowed attackers to reach it over the internet. Really a lot of it comes down to proper network segmentation and isolation.
+
+The labs were well done. SANS gave each student their own individual environment setup (.101, .102, etc.) so there was no cross-contamination of students sending requests or exploits to each other's targets. This was a nice touch and something I appreciated given how chaotic shared lab environments can be.
+
+![Classroom setup with the ICS613 Bench and Lab Testing slide, dual laptops, and PLC rack in the background](/assets/images/ICS613/IMG_6100.jpg)
+***
+
+# In-Person Experience
+
+This was my first SANS course taken in-person and it was held at the [SANS Cyber Defense Initiative (CDI) 2026](https://www.sans.org/cyber-security-training-events/) conference in Washington, D.C. After taking my previous two SANS courses on-demand from home, the in-person experience was a **game changer**. Building rapport with the professor and classmates, asking questions live, making jokes, having beers after class. It just hits different. If you have the option to take a SANS course in person, do it.
+
+The instructor was knowledgeable and engaging. The bar for SANS instructors is high and I've yet to run into anyone from their instructor org that was incompetent. They are also quite versatile unlike universities or colleges that focus on one topic. Having the Dragos folks in the room was also a bonus. They shared boots-on-the-ground perspective about what they see day to day in ICS environments. These were my type of people, the hands-on-keyboard crowd doing 5-day assessments.
+
+One of the highlights of CDI was getting the chance to listen to [Brett Leatherman](https://www.sans.org/profiles/brett-leatherman), Assistant Director of the FBI's Cyber Division, give a talk on ["Defending the Digital Frontier: The FBI's Evolving Cyber Mission"](https://www.sans.org/webcasts/sans-defending-digital-frontier-fbis-evolving-cyber-mission). It was a bit of a standard FBI talk but it's good to see they are working more closely with the public and pushing alerts on ongoing cyber threats to protect organizations. I really think the biggest benefit from the FBI's efforts isn't for the top 20 percent of organizations that already have mature security programs. It's for the bottom 80 percent, the small businesses with lower security budgets (yes, we are overhead) that benefit the most from the large announcements, TTPs, and guidance on what to do when they see industry attacks the FBI is tracking.
+
+![Brett Leatherman fireside chat at SANS CDI 2026](/assets/images/ICS613/IMG_6110.jpg)
+
+***
+
+# Capstone
+
+The final section was a capstone exercise where students continued their penetration test and assessment against the local ICS613 kit and the in-class physical range. This was the culmination of everything taught throughout the week, putting the methodology into practice against real ICS hardware and software.
+
+![CLICK PLC kit wired up to the ICS training board with programming software](/assets/images/ICS613/IMG_6101.jpg)
+
+***
+
+# Final Thoughts - The Culture Shock
+
+This is the section I really want to talk about because I think it matters more than any course review.
+
+Coming from IT pentesting where the security culture has matured significantly over the years, stepping into the ICS/OT world was a culture shock. In the IT world, researchers find vulnerabilities, companies push better security bars, and the industry holds vendors and organizations accountable. There's leverage. If your software has a critical vulnerability and you don't patch it, you're going to hear about it publicly.
+
+**The ICS/OT field doesn't have that same leverage.** Organizations deploy vendor software, PLCs, and hardware everywhere but have little to no ability to push vendors to build things more securely or work on better solutions. The security posture falls back to network segmentation and some hardening, but ultimately it feels like access to the environment is really all you need. Things are fragile.
+
+I know the common refrain is that OT security is "20 years behind IT security" and I heard that repeatedly during the course. But here's what concerns me: initial access to organizations is only going to increase over the coming years. Phishing is getting better, supply chain attacks are expanding, and the attack surface keeps growing. If there are breaches into these environments, we are going to see real issues.
+
+What genuinely scares me is the ability for attackers to brick devices, shut things down, and manipulate the four fundamental process controls: **flow, pressure, temperature, and level**. These aren't abstract concepts. These are the variables that keep water treatment plants running, power grids stable, and manufacturing lines safe. OT is a world of "be careful" talk because the consequences of getting it wrong aren't a data breach notification, they're physical.
+
+The ICS/OT security community has a vendor problem that IT security largely solved through public pressure, bug bounties, and regulatory teeth. Until there's similar leverage in the OT space, the gap between attacker capability and defender readiness is going to keep widening. I hope I'm wrong, but the trajectory concerns me.
+
+***
+
+# Would I Recommend?
+
+### YES
+
+If you're an IT pentester curious about ICS/OT, this course is a solid bridge. The first few days will feel familiar and the ICS-specific material builds naturally on top of what you already know. The PLC kit, the hands-on labs, and the capstone make it tangible in a way that reading whitepapers never will. Take it in person if you can.
+
+*Disclaimer: I would NOT recommend any SANS course unless an employer is paying for it. 8K+ can be spent on so many Udemy courses, books, or alternative training.*
