@@ -11,7 +11,7 @@ categories: review
 
 I've been pentesting IT systems my entire career and had never touched an OT/ICS system before this course. I had some knowledge of PLCs and an insane amount of imposter syndrome whenever I heard about attacks like [Stuxnet](https://en.wikipedia.org/wiki/Stuxnet). I still believe Stuxnet is the best and most interesting well-executed malware that society currently knows about. Who knows what the nation states are sitting on right now. This course doesn't come with a GIAC certification so there is a little less incentive for some people to take it, but I was genuinely excited to get into this space and learn from the people working in it.
 
-I was lucky enough to have my employer, AWS, pay for the training through their [Strive to be the Earth's Best Employer](https://www.amazon.jobs/content/en/our-workplace/leadership-principles) initiative. This is my third SANS course overall but my first two were the GCIA (SANS 503, review [here](https://raindayzz.com/review/2021/07/27/GIAC-SANS503.html)) and the GXPN (SANS 660, review [here](https://raindayzz.com/review/2024/08/03/SANS-660-Review.html)), both taken on-demand from home.
+I was lucky enough to have my employer, AWS, pay for the training. This is my third SANS course overall but my first two were the GCIA (SANS 503, review [here](https://raindayzz.com/review/2021/07/27/GIAC-SANS503.html)) and the GXPN (SANS 660, review [here](https://raindayzz.com/review/2024/08/03/SANS-660-Review.html)), both taken on-demand from home.
 
 ***
 
